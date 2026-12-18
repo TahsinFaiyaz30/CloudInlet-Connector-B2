@@ -1,6 +1,6 @@
 # Backblaze B2 Connector for CloudInlet
 
-This repository distributes the **Backblaze B2** provider connector. Its current version is **1.0.17**. The SDK and provider implementation live in CloudInlet. [Source for 1.0.17](https://github.com/TahsinFaiyaz30/CloudInlet/tree/daedb3e66fdc1e28a34202ccb73bcaa20be1595b/connectors/BackblazeB2)
+This repository distributes the **Backblaze B2** provider connector. Its current version is **1.0.18**. The SDK and provider implementation live in CloudInlet. [Source for 1.0.18](https://github.com/TahsinFaiyaz30/CloudInlet/tree/4ed0e6df2927e5970a2f60b0231eb701a763856d/connectors/BackblazeB2)
 
 ## Release history
 
@@ -8,6 +8,7 @@ Each version has its own signed download and release notes. [GitHub releases](ht
 
 | Connector | Version | Platform | Connector SDK | Package | Release notes |
 | --- | --- | --- | --- | --- | --- |
+| [Backblaze B2](https://github.com/TahsinFaiyaz30/CloudInlet-Connector-B2) | 1.0.18 | Windows x64 | ≥ 1.9.0, < 2.0.0 | [b2-1.0.18.cipack](https://github.com/TahsinFaiyaz30/CloudInlet-Connector-B2/releases/download/v1.0.18/b2-1.0.18.cipack) | [Release notes](https://github.com/TahsinFaiyaz30/CloudInlet-Connector-B2/releases/tag/v1.0.18) |
 | [Backblaze B2](https://github.com/TahsinFaiyaz30/CloudInlet-Connector-B2) | 1.0.17 | Windows x64 | ≥ 1.9.0, < 2.0.0 | [b2-1.0.17.cipack](https://github.com/TahsinFaiyaz30/CloudInlet-Connector-B2/releases/download/v1.0.17/b2-1.0.17.cipack) | [Release notes](https://github.com/TahsinFaiyaz30/CloudInlet-Connector-B2/releases/tag/v1.0.17) |
 | [Backblaze B2](https://github.com/TahsinFaiyaz30/CloudInlet-Connector-B2) | 1.0.16 | Windows x64 | ≥ 1.9.0, < 2.0.0 | [b2-1.0.16.cipack](https://github.com/TahsinFaiyaz30/CloudInlet-Connector-B2/releases/download/v1.0.16/b2-1.0.16.cipack) | [Release notes](https://github.com/TahsinFaiyaz30/CloudInlet-Connector-B2/releases/tag/v1.0.16) |
 | [Backblaze B2](https://github.com/TahsinFaiyaz30/CloudInlet-Connector-B2) | 1.0.15 | Windows x64 | ≥ 1.8.0, < 2.0.0 | [b2-1.0.15.cipack](https://github.com/TahsinFaiyaz30/CloudInlet-Connector-B2/releases/download/v1.0.15/b2-1.0.15.cipack) | [Release notes](https://github.com/TahsinFaiyaz30/CloudInlet-Connector-B2/releases/tag/v1.0.15) |
